@@ -59,17 +59,11 @@ class DocumentState {
 
 class TestReplayViewModel extends ReplayViewModel<CounterState> {
   TestReplayViewModel({
-    int historyLimit = 100,
-    Duration? debounceHistory,
-    void Function(bool)? onCanUndoChanged,
-    void Function(bool)? onCanRedoChanged,
-  }) : super(
-          const CounterState(0),
-          historyLimit: historyLimit,
-          debounceHistory: debounceHistory,
-          onCanUndoChanged: onCanUndoChanged,
-          onCanRedoChanged: onCanRedoChanged,
-        );
+    super.historyLimit,
+    super.debounceHistory,
+    super.onCanUndoChanged,
+    super.onCanRedoChanged,
+  }) : super(const CounterState(0));
 
   @override
   void init() {
@@ -94,18 +88,11 @@ class TestReplayAsyncViewModel extends ReplayAsyncViewModelImpl<DocumentState> {
 
   TestReplayAsyncViewModel({
     this.shouldFail = false,
-    int historyLimit = 100,
-    Duration? debounceHistory,
-    void Function(bool)? onCanUndoChanged,
-    void Function(bool)? onCanRedoChanged,
-  }) : super(
-          AsyncState.initial(),
-          loadOnInit: true,
-          historyLimit: historyLimit,
-          debounceHistory: debounceHistory,
-          onCanUndoChanged: onCanUndoChanged,
-          onCanRedoChanged: onCanRedoChanged,
-        );
+    super.historyLimit,
+    super.debounceHistory,
+    super.onCanUndoChanged,
+    super.onCanRedoChanged,
+  }) : super(AsyncState.initial(), loadOnInit: true);
 
   @override
   Future<DocumentState> init() async {

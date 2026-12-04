@@ -26,7 +26,7 @@
 
 ```yaml
 dependencies:
-  reactive_notifier_replay: ^2.16.1
+  reactive_notifier_replay: ^2.19.0
 ```
 
 Then run:

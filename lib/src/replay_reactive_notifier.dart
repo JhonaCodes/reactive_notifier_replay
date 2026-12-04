@@ -100,11 +100,11 @@ class ReplayReactiveNotifier<T> extends ChangeNotifier
     Key? key,
     bool autoDispose = false,
   }) : _inner = ReactiveNotifier<T>(
-          create,
-          related: related,
-          key: key,
-          autoDispose: autoDispose,
-        ) {
+         create,
+         related: related,
+         key: key,
+         autoDispose: autoDispose,
+       ) {
     // Initialize the history mixin
     initializeHistory(
       ReplayHistoryConfig(

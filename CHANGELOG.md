@@ -1,3 +1,12 @@
+# 2.19.0
+## Flutter 3.50 & Example
+
+### Updates
+- Synchronized version with reactive_notifier 2.19.0 and depend on `reactive_notifier ^2.19.0`
+- Requires Dart `^3.14.0` and Flutter `>=3.50.0`; older toolchains keep resolving 2.16.1
+- Added `example/example.dart`: a counter with undo/redo built on `ReplayReactiveNotifier`
+- Dev: `flutter_lints ^6.0.0`, `material_ui` for the example; applied `dart fix` and the current `dart format` style
+
 # 2.16.1
 ## Version Sync & Documentation
 
